@@ -12,20 +12,24 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>First In A Lifetime | Cinematic Travel Journal and Blog</title>
+    <title>First In A Lifetime | Coming Soon — Stories, Recipes &amp; Provisions</title>
     
-    <!-- TECHNICAL SEO FIXES -->
-    <link rel="canonical" href="https://firstinalifetime.com/index.html">
+    <!-- TECHNICAL SEO & OPEN GRAPH -->
+    <link rel="canonical" href="https://firstinalifetime.com/indexsignup.html">
     <link rel="icon" type="image/png" href="/Logos/favicon.png">
+    <meta name="description" content="Stories, recipes, and provisions for the road less scripted. Join the early dispatch list for First In A Lifetime.">
+    <meta property="og:title" content="First In A Lifetime | Coming Soon">
+    <meta property="og:description" content="Stories, recipes, and provisions for the road less scripted. Join the early dispatch list.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://firstinalifetime.com/indexsignup.html">
+    <meta property="og:image" content="https://firstinalifetime.com/hero.webp">
     
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <meta name="description" content="Travel Stories, Photographs, Photos, Blog, Commentary, Tips, Tricks, Guide, Food, Destinations, Places, World, International, USA, Local | First In A Lifetime">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <style>
-        /* Workspace adjustments to match original site canvas and footer leather block */
         body.teaser-body {
             display: flex;
             flex-direction: column;
@@ -35,8 +39,7 @@
             margin: 0;
         }
 
-        /* Clean Header with only Logo - Fixed layer hierarchy */
-        .main-header {
+        .teaser-header {
             display: flex;
             justify-content: flex-start;
             align-items: center;
@@ -46,7 +49,6 @@
             z-index: 30;
         }
 
-        /* Workspace Core Layout - Contains absolute items safely */
         .teaser-workspace {
             position: relative;
             width: 100%;
@@ -57,11 +59,10 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding: 40px 20px;
+            padding: 50px 20px;
             z-index: 10;
         }
 
-        /* Hero Brand Section in Center */
         .teaser-hero-content {
             text-align: center;
             margin-bottom: 30px;
@@ -79,10 +80,9 @@
             width: 280px;
             height: auto;
             display: block;
-            margin: 0 auto 12px auto;
+            margin: 0 auto 2rem auto;
         }
 
-        /* Entire Slogan styled with bold weight and the leather texture inside all letters */
         .teaser-hero-content .hero-subtitle {
             font-family: 'Cormorant Garamond', serif;
             font-style: italic;
@@ -96,7 +96,6 @@
             text-shadow: 0 1px 2px rgba(255,255,255,0.15);
         }
 
-        /* Pinned Polaroids Container */
         .teaser-polaroids {
             position: absolute;
             width: 100%;
@@ -110,22 +109,21 @@
         .polaroid-tease {
             position: absolute;
             background: #fcf9f2;
-            padding: 12px 12px 45px 12px; 
-            width: 190px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            padding: 12px 12px 42px 12px; 
+            width: 185px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.45);
             pointer-events: auto;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .polaroid-tease img {
             width: 100%;
-            height: 150px;
+            height: 145px;
             object-fit: cover;
             filter: sepia(15%) contrast(105%);
             display: block;
         }
 
-        /* Red Pin Graphic */
         .pin {
             position: absolute;
             top: -7px;
@@ -139,10 +137,9 @@
             z-index: 5;
         }
 
-        /* Wiggle Hover Effect */
         .polaroid-tease:hover {
             animation: wiggle 0.4s ease infinite alternate;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.65);
             z-index: 25;
         }
 
@@ -151,27 +148,24 @@
             100% { transform: calc(var(--rot) + 2deg) scale(1.03) translateY(-4px); }
         }
 
-        /* Specific Sporadic Positioning */
-        .tp-1 { top: 20px; left: 6%; --rot: -5deg; transform: rotate(-5deg); }
-        .tp-2 { bottom: 30px; left: 8%; --rot: 4deg; transform: rotate(4deg); }
-        .tp-3 { top: 30px; right: 6%; --rot: 4deg; transform: rotate(4deg); }
-        .tp-4 { bottom: 30px; right: 8%; --rot: -5deg; transform: rotate(-5deg); }
+        .tp-1 { top: 20px; left: 5%; --rot: -5deg; transform: rotate(-5deg); }
+        .tp-2 { bottom: 25px; left: 7%; --rot: 4deg; transform: rotate(4deg); }
+        .tp-3 { top: 25px; right: 5%; --rot: 4deg; transform: rotate(4deg); }
+        .tp-4 { bottom: 25px; right: 7%; --rot: -5deg; transform: rotate(-5deg); }
 
-
-        /* Interactive Recipe Card (Flip Up) */
         .recipe-section-tease {
             position: relative;
             z-index: 20;
             perspective: 1200px;
-            width: 340px;
-            max-width: 90vw;
+            width: 350px;
+            max-width: 92vw;
             margin-top: 10px;
         }
 
         .card-underneath {
             background: #24211c;
             border: 1px dashed #423b32;
-            padding: 20px 18px;
+            padding: 22px 18px;
             border-radius: 4px;
             text-align: center;
             box-shadow: inset 0 2px 8px rgba(0,0,0,0.6);
@@ -179,72 +173,28 @@
 
         .card-underneath h3 {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.3rem;
+            font-size: 1.35rem;
             color: #d6cebf;
             margin-bottom: 6px;
         }
 
         .card-underneath p {
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             color: #9e9587;
-            margin-bottom: 12px;
+            margin-bottom: 14px;
             line-height: 1.4;
         }
 
-        .signup-form {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-
-        .signup-form input {
-            background: #181614;
-            border: 1px solid #423b32;
-            padding: 9px 12px;
-            color: #f4efe6;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            border-radius: 2px;
-            outline: none;
-        }
-
-        .signup-form input:focus {
-            border-color: #8c7d6b;
-        }
-
-        .signup-form button {
-            background: #f4efe6;
-            color: #181614;
-            border: none;
-            padding: 9px;
-            font-family: 'Inter', sans-serif;
-            font-weight: 500;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            cursor: pointer;
-            border-radius: 2px;
-            transition: background 0.2s;
-        }
-
-        .signup-form button:hover {
-            background: #d6cebf;
-        }
-
         .privacy-note {
-            font-size: 0.65rem;
-            color: #6b6357;
-            margin-top: 10px;
-            line-height: 1.3;
+            font-size: 0.68rem;
+            color: #7c7365;
+            margin-top: 12px;
+            line-height: 1.35;
         }
 
-        /* Recipe Card Flap */
         .recipe-flap {
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
+            inset: 0;
             background: #f4ecd8;
             color: #2c2721;
             padding: 25px 20px;
@@ -292,91 +242,78 @@
         }
 
         .recipe-flap .hint {
-            font-size: 0.65rem;
+            font-size: 0.68rem;
             color: #948877;
-            margin-top: 20px;
+            margin-top: 18px;
             font-style: italic;
         }
 
-        .recipe-section-tease:hover .recipe-flap {
+        .recipe-section-tease:hover .recipe-flap,
+        .recipe-section-tease.is-open .recipe-flap {
             transform: rotateX(180deg);
             box-shadow: 0 -10px 25px rgba(0,0,0,0.3);
-        }
-
-        /* Footer Layer Fix */
-        .main-footer {
-            position: relative;
-            z-index: 30;
+            pointer-events: none;
         }
 
         .footer-socials {
             display: flex;
             justify-content: center;
+            flex-wrap: wrap;
             list-style: none;
-            gap: 25px;
-            margin-bottom: 20px;
+            gap: 22px;
+            margin-bottom: 18px;
             padding: 0;
         }
 
         .footer-socials a {
-            color: #d4ccc0; 
+            color: #110b08; 
             text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600; 
+            font-size: 0.88rem;
+            font-weight: 700; 
             text-transform: uppercase;
             letter-spacing: 0.1em;
-            transition: color 0.2s;
+            transition: opacity 0.2s;
             font-family: 'Inter', sans-serif;
         }
 
         .footer-socials a:hover {
-            color: #ffffff;
+            opacity: 0.65;
         }
 
-        .footer-bottom p {
-            color: #d0c8bc !important; 
-            font-weight: 500; 
-        }
-
-        .footer-bottom p:last-child {
-            color: #b0a594 !important;
-        }
-
-        /* Responsive adjustments */
         @media (max-width: 900px) {
+            .teaser-header { padding: 16px 20px; justify-content: center; }
+            .teaser-workspace { padding: 130px 16px 140px 16px; }
             .polaroid-tease {
-                width: 120px;
-                padding: 8px 8px 30px 8px;
+                width: 112px;
+                padding: 7px 7px 26px 7px;
             }
             .polaroid-tease img {
-                height: 95px;
+                height: 86px;
             }
-            .tp-1 { top: 10px; left: 2%; }
-            .tp-2 { bottom: 10px; left: 2%; }
-            .tp-3 { top: 10px; right: 2%; }
-            .tp-4 { bottom: 10px; right: 2%; }
+            .tp-1 { top: 8px; left: 3%; }
+            .tp-2 { bottom: 12px; left: 3%; }
+            .tp-3 { top: 8px; right: 3%; }
+            .tp-4 { bottom: 12px; right: 3%; }
+            .recipe-section-tease { margin: 20px auto; }
         }
     </style>
 </head>
 <body class="teaser-body fade-out">
 
-    <!-- Main Header with corrected stacking context -->
-    <header class="main-header">
+    <header class="teaser-header">
         <div class="logo">
             <a href="index.html">
-                <img src="Logos/WoodsLogoTopClear.png" alt="Logo" class="logo-img" width="120" height="40">
+                <img src="Logos/WoodsLogoTopClear.png" alt="First In A Lifetime Emblem" class="logo-img" width="120" height="72">
             </a>
         </div>
     </header>
 
-    <!-- Main Teaser Workspace Area -->
     <div class="teaser-workspace">
         
-        <!-- Pinned Polaroids Container -->
         <div class="teaser-polaroids">
             <div class="polaroid-tease tp-1">
                 <div class="pin"></div>
-                <img src="Photos/NewZealand/TheShire.webp" alt="The Ghost Of Roma Sparta" width="600" height="600" loading="lazy">
+                <img src="Photos/Rome/romasparita.webp" onerror="this.onerror=null;this.src='Photos/Morocco/marketdoors.webp';" alt="The Ghost Of Roma Sparita" width="600" height="600" loading="lazy">
             </div>
 
             <div class="polaroid-tease tp-2">
@@ -395,119 +332,65 @@
             </div>
         </div>
 
-        <!-- Center Brand Emblem, Words, and Fully Textured Slogan -->
         <div class="teaser-hero-content">
-            <img src="Logos/WoodsLogoTopClear.png" alt="FIAL Emblem" class="hero-emblem-center" width="320" height="320">
-            <img src="Logos/WoodsLogoWordsClear.png" alt="First In A Lifetime" class="hero-logo-text" width="325" height="auto" style="margin-bottom: 2rem;">
-            <h2 class="hero-subtitle">“Stories, recipes, and provisions for the road less scripted”</h2>
+            <img src="Logos/WoodsLogoTopClear.png" alt="FIAL Emblem" class="hero-emblem-center" width="110" height="110">
+            <img src="Logos/WoodsLogoWordsClear.png" alt="First In A Lifetime" class="hero-logo-text" width="280" height="78">
+            <h1 class="hero-subtitle">“Stories, recipes, and provisions for the road less scripted”</h1>
         </div>
 
-        <!-- Interactive Recipe Card / Email Signup Section -->
-        <div class="recipe-section-tease">
-            
-            <!-- Hidden Beneath Flap -->
+        <!-- Interactive Recipe Card / Direct MailerLite Embed -->
+        <div class="recipe-section-tease" id="dispatch-card">
             <div class="card-underneath">
                 <h3>Be One of the First</h3>
-                <p>Start the journey. Enter your email address to get early dispatches and updates.</p>
+                <p>Start the journey. Enter your email address to get early dispatches and print drop alerts.</p>
                 
-                <!-- Hidden iframe to capture the silent form submission response -->
-                <iframe name="hidden-iframe" style="display:none;"></iframe>
-
-                <!-- Form pointing to MailerLite endpoint via hidden iframe target -->
-                <form id="custom-signup-form" action="https://assets.mailerlite.com/json/2640833/forms/m8vPCD/subscribe" method="POST" target="hidden-iframe" class="signup-form">
-                    <input type="email" id="signup-email" name="fields[email]" placeholder="Enter your email address..." required>
-                    <input type="hidden" name="ml-submit" value="1">
-                    <button type="submit" id="signup-btn">Sign Up For Updates</button>
-                </form>
-                
-                <!-- Success message container (hidden by default) -->
-                <div id="form-success-message" style="display: none; color: #d6cebf; font-size: 0.85rem; margin-top: 10px; font-family: 'Inter', sans-serif;">
-                    ✓ You're on the list. Welcome to the journey.
-                </div>
+                <!-- Official MailerLite Embedded Container (Styled via style.css) -->
+                <div class="ml-embedded" data-form="m8vPCD"></div>
 
                 <div class="privacy-note">
                     Strictly zero spam. Your information is kept private and secure, and will never be sold or shared with anyone, ever.
                 </div>
             </div>
 
-            <!-- Flipping Flap -->
-            <div class="recipe-flap">
+            <!-- Flipping Flap (Hover on Desktop, Tap on Mobile) -->
+            <div class="recipe-flap" onclick="document.getElementById('dispatch-card').classList.add('is-open')">
                 <div class="tape"></div>
                 <h2>Coming Soon</h2>
                 <span class="sub-text">First In A Lifetime</span>
-                <div class="hint">hover to open dispatch</div>
+                <div class="hint">hover or tap to open dispatch</div>
             </div>
-
         </div>
 
     </div>
 
-    <!-- Weathered Leather Footer Block -->
-    <footer class="main-footer weathered-leather-block" style="padding: 30px 20px;">
+    <footer class="main-footer weathered-leather-block" style="padding: 30px 20px; margin-top: 40px;">
         <ul class="footer-socials">
-            <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank">Instagram</a></li>
-            <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank">TikTok</a></li>
-            <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank">YouTube</a></li>
-            <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank">Facebook</a></li>
+            <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
             <li><a href="mailto:firstinalifetime@gmail.com">Contact Us</a></li>
         </ul>
-        <div class="footer-bottom" style="text-align: center; margin: 0 auto; max-width: 800px; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px;">
-            <p style="font-size: 0.85rem; margin-bottom: 8px;">All original photography, journals, and text content are property of First In A Lifetime. Unauthorized use or duplication is strictly prohibited.</p>
-            <p style="font-size: 0.80rem;">&copy; 2026 First In A Lifetime. All rights reserved.</p>
+        <div class="footer-bottom" style="max-width: 800px; border-top: 1px solid rgba(17,11,8,0.2); padding-top: 18px;">
+            <p>All original photography, journals, and text content are property of First In A Lifetime. Unauthorized use or duplication is strictly prohibited.</p>
+            <p>&copy; 2026 First In A Lifetime. All rights reserved.</p>
         </div>
     </footer>
 
     <script>
     document.addEventListener("DOMContentLoaded", function () {
         document.body.classList.remove("fade-out");
-
-        document.querySelectorAll("a").forEach(link => {
-            const href = link.getAttribute("href");
-            if (!href || href.startsWith("#") || href.startsWith("http")) return;
-
-            link.addEventListener("click", function (e) {
-                e.preventDefault();
-                document.body.classList.add("ext-fade");
-                setTimeout(() => {
-                    window.location.href = href;
-                }, 350);
-            });
-        });
-
-        // Script to handle the visual transition smoothly via the hidden iframe setup
-        const form = document.getElementById('custom-signup-form');
-        const emailInput = document.getElementById('signup-email');
-        const submitBtn = document.getElementById('signup-btn');
-        const successMsg = document.getElementById('form-success-message');
-
-        if (form) {
-            form.addEventListener('submit', function (e) {
-                const emailVal = emailInput.value.trim();
-                if (!emailVal) return;
-
-                // Give immediate feedback to the user
-                submitBtn.disabled = true;
-                submitBtn.textContent = 'Joining...';
-
-                // Brief timeout to let the native form post fire into the iframe, then reveal success
-                setTimeout(() => {
-                    form.style.display = 'none';
-                    successMsg.style.display = 'block';
-                }, 500);
-            });
-        }
     });
     </script>
 
-<!-- MailerLite Universal -->
-<script>
-    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-    ml('account', '2640833');
-</script>
-<!-- End MailerLite Universal -->
-
+    <!-- MailerLite Universal -->
+    <script>
+        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+        ml('account', '2640833');
+    </script>
 </body>
 </html>
