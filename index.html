@@ -12,176 +12,367 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>First In A Lifetime | Cinematic Travel Journal, Photography &amp; Recipes</title>
+    <title>First In A Lifetime | Coming Soon — Stories, Recipes &amp; Provisions</title>
     
     <!-- TECHNICAL SEO & OPEN GRAPH -->
-    <link rel="canonical" href="https://firstinalifetime.com/">
+    <link rel="canonical" href="https://firstinalifetime.com/indexsignup.html">
     <link rel="icon" type="image/png" href="/Logos/favicon.png">
-    <meta name="description" content="Stories, global recipes, and fine-art photography for the road less scripted. Explore unscripted travel memoirs and culinary field notes from First In A Lifetime.">
-    <meta property="og:title" content="First In A Lifetime | Stories, Recipes &amp; Provisions for the Road Less Scripted">
-    <meta property="og:description" content="An independent travel journal, photography archive, and global kitchen blueprint for those who aren't finished exploring.">
+    <meta name="description" content="Stories, recipes, and provisions for the road less scripted. Join the early dispatch list for First In A Lifetime.">
+    <meta property="og:title" content="First In A Lifetime | Coming Soon">
+    <meta property="og:description" content="Stories, recipes, and provisions for the road less scripted. Join the early dispatch list.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://firstinalifetime.com/">
+    <meta property="og:url" content="https://firstinalifetime.com/indexsignup.html">
     <meta property="og:image" content="https://firstinalifetime.com/hero.webp">
-    <meta name="twitter:card" content="summary_large_image">
     
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-</head>
-<body class="fade-out">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    <header class="main-header">
+    <style>
+        body.teaser-body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            justify-content: space-between;
+            overflow-x: hidden;
+            margin: 0;
+        }
+
+        .teaser-header {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            padding: 20px 40px;
+            width: 100%;
+            position: relative;
+            z-index: 30;
+        }
+
+        .teaser-workspace {
+            position: relative;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 20px;
+            z-index: 10;
+        }
+
+        .teaser-hero-content {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 15;
+        }
+
+        .teaser-hero-content .hero-emblem-center {
+            width: 110px;
+            height: auto;
+            margin-bottom: 8px;
+        }
+
+        .teaser-hero-content .hero-logo-text {
+            width: 280px;
+            height: auto;
+            display: block;
+            margin: 0 auto 2rem auto;
+        }
+
+        .teaser-hero-content .hero-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-weight: 700;
+            font-size: 1.45rem;
+            letter-spacing: 0.05em;
+            color: #181512;
+            background: #181512 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" opacity="0.12"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" /></filter><rect width="100%" height="100%" filter="url(%23n)"/></svg>');
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 1px 2px rgba(255,255,255,0.15);
+        }
+
+        .teaser-polaroids {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .polaroid-tease {
+            position: absolute;
+            background: #fcf9f2;
+            padding: 12px 12px 42px 12px; 
+            width: 185px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.45);
+            pointer-events: auto;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .polaroid-tease img {
+            width: 100%;
+            height: 145px;
+            object-fit: cover;
+            filter: sepia(15%) contrast(105%);
+            display: block;
+        }
+
+        .pin {
+            position: absolute;
+            top: -7px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 12px;
+            background: radial-gradient(circle at 35% 35%, #ff5252, #b71c1c);
+            border-radius: 50%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+            z-index: 5;
+        }
+
+        .polaroid-tease:hover {
+            animation: wiggle 0.4s ease infinite alternate;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.65);
+            z-index: 25;
+        }
+
+        @keyframes wiggle {
+            0% { transform: rotate(var(--rot)) scale(1.03) translateY(0); }
+            100% { transform: calc(var(--rot) + 2deg) scale(1.03) translateY(-4px); }
+        }
+
+        .tp-1 { top: 20px; left: 5%; --rot: -5deg; transform: rotate(-5deg); }
+        .tp-2 { bottom: 25px; left: 7%; --rot: 4deg; transform: rotate(4deg); }
+        .tp-3 { top: 25px; right: 5%; --rot: 4deg; transform: rotate(4deg); }
+        .tp-4 { bottom: 25px; right: 7%; --rot: -5deg; transform: rotate(-5deg); }
+
+        .recipe-section-tease {
+            position: relative;
+            z-index: 20;
+            perspective: 1200px;
+            width: 350px;
+            max-width: 92vw;
+            margin-top: 10px;
+        }
+
+        .card-underneath {
+            background: #24211c;
+            border: 1px dashed #423b32;
+            padding: 22px 18px;
+            border-radius: 4px;
+            text-align: center;
+            box-shadow: inset 0 2px 8px rgba(0,0,0,0.6);
+        }
+
+        .card-underneath h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.35rem;
+            color: #d6cebf;
+            margin-bottom: 6px;
+        }
+
+        .card-underneath p {
+            font-size: 0.82rem;
+            color: #9e9587;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        .privacy-note {
+            font-size: 0.68rem;
+            color: #7c7365;
+            margin-top: 12px;
+            line-height: 1.35;
+        }
+
+        .recipe-flap {
+            position: absolute;
+            inset: 0;
+            background: #f4ecd8;
+            color: #2c2721;
+            padding: 25px 20px;
+            border-radius: 2px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transform-origin: top;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            z-index: 25;
+        }
+
+        .tape {
+            position: absolute;
+            top: -9px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 20px;
+            background: rgba(245, 235, 210, 0.7);
+            border: 1px solid rgba(0,0,0,0.08);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            pointer-events: none;
+        }
+
+        .recipe-flap h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #3b332b;
+            margin-bottom: 4px;
+        }
+
+        .recipe-flap .sub-text {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: #736859;
+        }
+
+        .recipe-flap .hint {
+            font-size: 0.68rem;
+            color: #948877;
+            margin-top: 18px;
+            font-style: italic;
+        }
+
+        .recipe-section-tease:hover .recipe-flap,
+        .recipe-section-tease.is-open .recipe-flap {
+            transform: rotateX(180deg);
+            box-shadow: 0 -10px 25px rgba(0,0,0,0.3);
+            pointer-events: none;
+        }
+
+        .footer-socials {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 22px;
+            margin-bottom: 18px;
+            padding: 0;
+        }
+
+        .footer-socials a {
+            color: #110b08; 
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 700; 
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: opacity 0.2s;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .footer-socials a:hover {
+            opacity: 0.65;
+        }
+
+        @media (max-width: 900px) {
+            .teaser-header { padding: 16px 20px; justify-content: center; }
+            .teaser-workspace { padding: 130px 16px 140px 16px; }
+            .polaroid-tease {
+                width: 112px;
+                padding: 7px 7px 26px 7px;
+            }
+            .polaroid-tease img {
+                height: 86px;
+            }
+            .tp-1 { top: 8px; left: 3%; }
+            .tp-2 { bottom: 12px; left: 3%; }
+            .tp-3 { top: 8px; right: 3%; }
+            .tp-4 { bottom: 12px; right: 3%; }
+            .recipe-section-tease { margin: 20px auto; }
+        }
+    </style>
+</head>
+<body class="teaser-body fade-out">
+
+    <header class="teaser-header">
         <div class="logo">
             <a href="index.html">
                 <img src="Logos/WoodsLogoTopClear.png" alt="First In A Lifetime Emblem" class="logo-img" width="120" height="72">
             </a>
         </div>
-        <ul class="nav-links">
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="journal.html">Journal</a></li>
-            <li><a href="recipes.html">Recipes</a></li>
-            <li><a href="photos.html">Photos</a></li>
-            <li><a href="about.html">About</a></li>
-        </ul>
     </header>
 
-    <section id="home" class="hero home-hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <div class="hero-logo-wrapper">
-                <img src="Logos/WoodsLogoTopClear.png" alt="First In A Lifetime Crest" class="hero-emblem-center" width="300" height="300">
-                <img src="Logos/WoodsLogoWordsClear.png" alt="First In A Lifetime" class="hero-logo-text" width="325" height="90">
-            </div>
-            <h1 class="hero-subtitle">“Stories, Recipes, and Provisions for the road less scripted”</h1>
-            <a href="about.html" class="cta-button">Start The Journey</a>
-        </div>
-    </section>
-
-    <main class="content-container">
-        <section id="our-story" class="narrative-section">
-            <div class="narrative-grid">
-                <div class="text-block">
-                    <span class="section-tag">Introduction</span>
-                    <h2 class="section-title">A Passion for the Unseen World</h2>
-                    <p class="paragraph">Welcome to First In A Lifetime. This space is designed as a visual diary and cinematic travel archive—capturing moments that feel rare, emotional, and transient. We focus on the transitions, the golden hours, and the memory fragments left behind from the road.</p>
-                    <p class="paragraph">Explore the curated photography collections or dive deep into the sensory snapshots of my journeys across the globe.</p>
-                    <a href="about.html" class="text-link">Read our full philosophy &rarr;</a>
-                </div>
-                <div class="photo-block">
-                    <div class="intro-polaroid-feature">
-                        <img src="Photos/Austrailia/sydneysunset.webp" alt="Golden hour sunset over Sydney Harbor" width="600" height="450" loading="lazy" decoding="async">
-                        <span class="handwritten-caption" style="font-size: 1.65rem !important;">Chasing the horizon.</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Entries Ticker -->
-        <section class="updates-ticker-section">
-            <div class="ticker-header">
-                <span class="ticker-hint">ENTRIES</span>
-            </div>
-            <div class="updates-scroll-container">
-                <a href="Recipes/buncharecipe.html" class="update-card">
-                    <span class="update-date">July 26, 2026</span>
-                    <h4 class="update-title">Bún Chả Hanoi Recipe</h4>
-                    <p class="update-excerpt">No plastic kids stool required. But highly suggested.</p>
-                </a>
-                <a href="photos.html" class="update-card new-tag">
-                    <span class="update-date">July 26, 2026</span>
-                    <h4 class="update-title">Print Shop</h4>
-                    <p class="update-excerpt">Museum-grade prints from the road. (Coming Soon)</p>
-                </a>
-                <a href="Entries/romasparta.html" class="update-card">
-                    <span class="update-date">July 26, 2026</span>
-                    <h4 class="update-title">The Ghost of Roma Sparita</h4>
-                    <p class="update-excerpt">Have dinner with me in the Eternal City with a ghost.</p>
-                </a>
-                <a href="about.html" class="update-card new-tag">
-                    <span class="update-date">July 26, 2026</span>
-                    <h4 class="update-title">The Philosophy</h4>
-                    <p class="update-excerpt">An Essay on Travel and Bravery.</p>
-                </a> 
-                <a href="Recipes/tonkotsurecipe.html" class="update-card new-tag">
-                    <span class="update-date">July 26, 2026</span>
-                    <h4 class="update-title">Tonkotsu Ramen Broth Recipe</h4>
-                    <p class="update-excerpt">Forget the Campbell's Soup Snowman, this is the true cold buster!</p>
-                </a>
-            </div>
-        </section>
-
-        <!-- The Visual Archive Gallery -->
-        <section id="journal" class="gallery-section">
-            <div class="section-header-center">
-                <span class="section-tag">Snapshots</span>
-                <h2 class="section-title">The Visual Archive</h2>
-            </div>
-            
-            <div class="polaroid-grid">
-                <!-- Drop your Rome photo at Photos/Rome/romasparita.webp -->
-                <a href="Entries/romasparta.html" class="journal-card polaroid tilt-left">
-                    <div class="polaroid-img-wrapper">
-                        <img src="Photos/Rome/romasparita.webp" onerror="this.onerror=null;this.src='Photos/Morocco/marketdoors.webp';" alt="The Ghost Of Roma Sparita in Trastevere, Rome" width="600" height="600" loading="lazy" decoding="async">
-                    </div>
-                    <span class="handwritten-caption">The Ghost Of Roma Sparita</span>
-                </a>
-
-                <a href="Entries/buncha.html" class="journal-card polaroid tilt-right">
-                    <div class="polaroid-img-wrapper">
-                        <img src="Photos/Hanoi/bunchakim.webp" alt="Bún Chả And Belonging in Hanoi" width="600" height="600" loading="lazy" decoding="async">
-                    </div>
-                    <span class="handwritten-caption">Bún Chả And Belonging</span>
-                </a>
-
-                <a href="Entries/warped.html" class="journal-card polaroid tilt-left">
-                    <div class="polaroid-img-wrapper">
-                        <img src="Photos/Events/warped25spin.webp" alt="Warped Tour Festival Memories" width="600" height="600" loading="lazy" decoding="async">
-                    </div>
-                    <span class="handwritten-caption">Warped Tour</span>
-                </a>
-
-                <a href="Entries/communion.html" class="journal-card polaroid tilt-right">
-                    <div class="polaroid-img-wrapper">
-                        <img src="Photos/Lisbon/lisboa.webp" alt="Communion and Calçada in Lisbon" width="600" height="600" loading="lazy" decoding="async">
-                    </div>
-                    <span class="handwritten-caption">Communion and Calçada</span>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="main-footer weathered-leather-block">
-        <div class="footer-grid">
-            <div class="footer-column">
-                <h3 class="footer-brand">First In A Lifetime</h3>
-                <p class="footer-text">For those who aren't finished exploring. Because the world is too big, the sunsets too beautiful, and the stories too important to believe any adventure should happen only once.</p>
-            </div>
-            <div class="footer-column">
-                <h4 class="footer-heading">Navigation</h4>
-                <ul class="footer-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="journal.html">Journal</a></li>
-                    <li><a href="recipes.html">Recipes</a></li>
-                    <li><a href="photos.html">Photos</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="privacy.html">Privacy</a></li>
-                </ul>
+    <div class="teaser-workspace">
+        
+        <div class="teaser-polaroids">
+            <div class="polaroid-tease tp-1">
+                <div class="pin"></div>
+                <img src="Photos/Rome/romasparita.webp" onerror="this.onerror=null;this.src='Photos/Morocco/marketdoors.webp';" alt="The Ghost Of Roma Sparita" width="600" height="600" loading="lazy">
             </div>
 
-            <div class="footer-column">
-                <h4 class="footer-heading">Connect</h4>
-                <ul class="footer-links">
-                    <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                    <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank" rel="noopener noreferrer">TikTok</a></li>
-                    <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank" rel="noopener noreferrer">YouTube</a></li>
-                    <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-                    <li style="margin-top: 15px;"><a href="mailto:firstinalifetime@gmail.com">Contact Us</a></li>
-                </ul>
+            <div class="polaroid-tease tp-2">
+                <div class="pin"></div>
+                <img src="Photos/Hanoi/bunchakim.webp" alt="Bún Chả And Belonging" width="600" height="600" loading="lazy">
+            </div>
+
+            <div class="polaroid-tease tp-3">
+                <div class="pin"></div>
+                <img src="Photos/Events/warped25spin.webp" alt="Warped Tour" width="600" height="600" loading="lazy">
+            </div>
+
+            <div class="polaroid-tease tp-4">
+                <div class="pin"></div>
+                <img src="Photos/Lisbon/lisboa.webp" alt="Communion and Calçada" width="600" height="600" loading="lazy">
             </div>
         </div>
-        <div class="footer-bottom">
+
+        <div class="teaser-hero-content">
+            <img src="Logos/WoodsLogoTopClear.png" alt="FIAL Emblem" class="hero-emblem-center" width="110" height="110">
+            <img src="Logos/WoodsLogoWordsClear.png" alt="First In A Lifetime" class="hero-logo-text" width="280" height="78">
+            <h1 class="hero-subtitle">“Stories, recipes, and provisions for the road less scripted”</h1>
+        </div>
+
+        <!-- Interactive Recipe Card / Direct MailerLite Embed -->
+        <div class="recipe-section-tease" id="dispatch-card">
+            <div class="card-underneath">
+                <h3>Be One of the First</h3>
+                <p>Start the journey. Enter your email address to get early dispatches and print drop alerts.</p>
+                
+                <!-- Official MailerLite Embedded Container (Styled via style.css) -->
+                <div class="ml-embedded" data-form="m8vPCD"></div>
+
+                <div class="privacy-note">
+                    Strictly zero spam. Your information is kept private and secure, and will never be sold or shared with anyone, ever.
+                </div>
+            </div>
+
+            <!-- Flipping Flap (Hover on Desktop, Tap on Mobile) -->
+            <div class="recipe-flap" onclick="document.getElementById('dispatch-card').classList.add('is-open')">
+                <div class="tape"></div>
+                <h2>Coming Soon</h2>
+                <span class="sub-text">First In A Lifetime</span>
+                <div class="hint">hover or tap to open dispatch</div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="main-footer weathered-leather-block" style="padding: 30px 20px; margin-top: 40px;">
+        <ul class="footer-socials">
+            <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="mailto:firstinalifetime@gmail.com">Contact Us</a></li>
+        </ul>
+        <div class="footer-bottom" style="max-width: 800px; border-top: 1px solid rgba(17,11,8,0.2); padding-top: 18px;">
             <p>All original photography, journals, and text content are property of First In A Lifetime. Unauthorized use or duplication is strictly prohibited.</p>
             <p>&copy; 2026 First In A Lifetime. All rights reserved.</p>
         </div>
@@ -190,20 +381,16 @@
     <script>
     document.addEventListener("DOMContentLoaded", function () {
         document.body.classList.remove("fade-out");
-
-        document.querySelectorAll("a").forEach(link => {
-            const href = link.getAttribute("href");
-            if (!href || href.startsWith("#") || href.startsWith("http") || href.startsWith("mailto:")) return;
-
-            link.addEventListener("click", function (e) {
-                e.preventDefault();
-                document.body.classList.add("fade-out");
-                setTimeout(() => {
-                    window.location.href = href;
-                }, 350);
-            });
-        });
     });
+    </script>
+
+    <!-- MailerLite Universal -->
+    <script>
+        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+        ml('account', '2640833');
     </script>
 </body>
 </html>
