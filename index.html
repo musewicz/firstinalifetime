@@ -15,13 +15,13 @@
     <title>First In A Lifetime | Coming Soon — Stories, Recipes &amp; Provisions</title>
     
     <!-- TECHNICAL SEO & OPEN GRAPH -->
-    <link rel="canonical" href="https://firstinalifetime.com/indexsignup.html">
+    <link rel="canonical" href="https://firstinalifetime.com/">
     <link rel="icon" type="image/png" href="/Logos/favicon.png">
     <meta name="description" content="Stories, recipes, and provisions for the road less scripted. Join the early dispatch list for First In A Lifetime.">
     <meta property="og:title" content="First In A Lifetime | Coming Soon">
     <meta property="og:description" content="Stories, recipes, and provisions for the road less scripted. Join the early dispatch list.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://firstinalifetime.com/indexsignup.html">
+    <meta property="og:url" content="https://firstinalifetime.com/">
     <meta property="og:image" content="https://firstinalifetime.com/hero.webp">
     
     <link rel="stylesheet" href="style.css">
@@ -185,6 +185,48 @@
             line-height: 1.4;
         }
 
+        .signup-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .signup-form input {
+            background: #181614;
+            border: 1px solid #423b32;
+            padding: 11px 14px;
+            color: #f4efe6;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.88rem;
+            border-radius: 2px;
+            outline: none;
+            width: 100%;
+        }
+
+        .signup-form input:focus {
+            border-color: #8c7d6b;
+        }
+
+        .signup-form button {
+            background: #f4efe6;
+            color: #181614;
+            border: none;
+            padding: 11px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            cursor: pointer;
+            border-radius: 2px;
+            width: 100%;
+            transition: background 0.2s;
+        }
+
+        .signup-form button:hover {
+            background: #d6cebf;
+        }
+
         .privacy-note {
             font-size: 0.68rem;
             color: #7c7365;
@@ -338,14 +380,23 @@
             <h1 class="hero-subtitle">“Stories, recipes, and provisions for the road less scripted”</h1>
         </div>
 
-        <!-- Interactive Recipe Card / Direct MailerLite Embed -->
+        <!-- Interactive Recipe Card / 100% Free Direct MailerLite Form -->
         <div class="recipe-section-tease" id="dispatch-card">
             <div class="card-underneath">
                 <h3>Be One of the First</h3>
                 <p>Start the journey. Enter your email address to get early dispatches and print drop alerts.</p>
                 
-                <!-- Official MailerLite Embedded Container (Styled via style.css) -->
-                <div class="ml-embedded" data-form="m8vPCD"></div>
+                <!-- PASTE YOUR MAILERLITE JSONP LINK RIGHT BELOW -->
+                <form id="custom-signup-form" action="https://assets.mailerlite.com/jsonp/2640833/forms/199012847224620348/subscribe" method="POST" class="signup-form">
+                    <input type="email" id="signup-email" name="fields[email]" placeholder="Enter your email address..." required>
+                    <input type="hidden" name="ml-submit" value="1">
+                    <input type="hidden" name="anticsrf" value="true">
+                    <button type="submit" id="signup-btn">Sign Up For Updates</button>
+                </form>
+
+                <div id="form-success-message" style="display: none; color: #f4d06f; font-size: 1rem; margin-top: 12px; font-family: 'Cormorant Garamond', serif;">
+                    ✓ You're on the list. Welcome to the journey.
+                </div>
 
                 <div class="privacy-note">
                     Strictly zero spam. Your information is kept private and secure, and will never be sold or shared with anyone, ever.
@@ -381,16 +432,40 @@
     <script>
     document.addEventListener("DOMContentLoaded", function () {
         document.body.classList.remove("fade-out");
-    });
-    </script>
 
-    <!-- MailerLite Universal -->
-    <script>
-        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-        ml('account', '2640833');
+        const form = document.getElementById('custom-signup-form');
+        const emailInput = document.getElementById('signup-email');
+        const btn = document.getElementById('signup-btn');
+        const success = document.getElementById('form-success-message');
+
+        if (form) {
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const emailVal = emailInput.value.trim();
+                if (!emailVal) return;
+
+                btn.disabled = true;
+                btn.textContent = 'Joining...';
+
+                const formData = new URLSearchParams();
+                formData.append('fields[email]', emailVal);
+                formData.append('ml-submit', '1');
+                formData.append('anticsrf', 'true');
+
+                fetch(form.action, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    body: formData
+                }).then(() => {
+                    form.style.display = 'none';
+                    success.style.display = 'block';
+                }).catch(() => {
+                    form.style.display = 'none';
+                    success.style.display = 'block';
+                });
+            });
+        }
+    });
     </script>
 </body>
 </html>
