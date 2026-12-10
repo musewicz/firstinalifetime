@@ -1,126 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DSV737RNQC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DSV737RNQC');
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bún Chả Recipe — First In A Lifetime</title>
+    <title>Bún Chả Hà Nội Recipe — First In A Lifetime</title>
+    
+    <!-- TECHNICAL SEO & OPEN GRAPH -->
+    <link rel="canonical" href="https://firstinalifetime.com/Recipes/buncharecipe.html">
+    <link rel="icon" type="image/png" href="/Logos/favicon.png">
     <link rel="stylesheet" href="../style.css">
+    <meta name="description" content="Authentic Vietnamese Bún Chả Hà Nội recipe—caramelized smoky pork patties, crisp pickled green papaya, fresh herbs, and balanced nước chấm.">
+    <meta property="og:title" content="Bún Chả Hà Nội Recipe — First In A Lifetime">
+    <meta property="og:description" content="Tender smoky pork patties, cool rice noodles, and a sauce that hits every tastebud. Recreate Hanoi's iconic street dish at home.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://firstinalifetime.com/Recipes/buncharecipe.html">
+    <meta property="og:image" content="https://firstinalifetime.com/Photos/Recipes/BunCha.webp">
+
+    <!-- STRUCTURED DATA (Recipe) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Recipe",
+      "name": "Bún Chả Hà Nội",
+      "image": [
+        "https://firstinalifetime.com/Photos/Recipes/BunCha.webp"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Matthew Usewicz"
+      },
+      "datePublished": "2026-07-26",
+      "description": "Tender smoky pork patties, cool rice noodles, and warm nước chấm dipping broth inspired by Old Quarter street stalls in Hanoi.",
+      "prepTime": "PT40M",
+      "cookTime": "PT20M",
+      "totalTime": "PT1H",
+      "recipeYield": "4 servings",
+      "recipeCategory": "Main Course",
+      "recipeCuisine": "Vietnamese",
+      "recipeIngredient": [
+        "1.5 lbs ground pork shoulder (20% fat minimum)",
+        "1 lb thin-sliced pork belly",
+        "3 tbsp fish sauce (nước mắm)",
+        "2 tbsp dark brown sugar or caramel sauce (nước màu)",
+        "3 cloves garlic, finely minced",
+        "2 shallots, finely minced",
+        "1 tsp freshly cracked black pepper",
+        "1 cup warm water, 3 tbsp fish sauce, 3 tbsp sugar, 2 tbsp rice vinegar & lime juice for nước chấm",
+        "1 lb dried rice vermicelli (bún), cooked and cooled",
+        "Fresh mint, Thai basil, cilantro, and perilla leaves"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Mix ground pork shoulder and sliced pork belly separately with minced shallots, garlic, fish sauce, brown sugar, and black pepper. Marinate for at least 1 hour."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Whisk warm water, sugar, fish sauce, rice vinegar, fresh lime juice, minced garlic, and sliced Thai chili together until balanced sweet, sour, and salty."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Form ground pork into small patties and grill both patties and pork belly slices over hot charcoal (or under a high broiler) until deeply charred and caramelized."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Submerge the hot grilled pork directly into bowls of warm nước chấm with pickled carrot and papaya, and serve alongside cool rice vermicelli and fresh herbs."
+        }
+      ]
+    }
+    </script>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-    <meta name="description" content="Bún Chả Recipe | First In A Lifetime">
-
-    <!-- RECIPE PAGE STYLING -->
-    <style>
-        .recipe-body {
-            background-color: #faf8f5;
-            color: #1a1a1a;
-            padding: 50px 60px;
-            border-radius: 6px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
-            margin: 40px auto;
-            max-width: 850px;
-        }
-
-        .recipe-meta-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            background: #f4f1ea;
-            padding: 20px;
-            border-radius: 4px;
-            margin: 30px 0;
-            border: 1px solid #d1cbbd;
-            text-align: center;
-        }
-
-        .meta-item span {
-            display: block;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #666;
-            margin-bottom: 5px;
-        }
-
-        .meta-item strong {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.3rem;
-            color: #1a1a1a;
-        }
-
-        .recipe-section-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2rem;
-            font-weight: 400;
-            margin-top: 40px;
-            margin-bottom: 20px;
-            letter-spacing: 0.03em;
-            border-bottom: 1px solid #d1cbbd;
-            padding-bottom: 8px;
-        }
-
-        .recipe-body ul, .recipe-body ol {
-            font-family: 'Inter', sans-serif;
-            font-weight: 300;
-            font-size: 1.05rem;
-            line-height: 1.8;
-            padding-left: 20px;
-            color: #2b2b2b;
-        }
-
-        .recipe-body li {
-            margin-bottom: 12px;
-        }
-
-        .recipe-story-intro {
-            font-family: 'Inter', sans-serif;
-            font-weight: 300;
-            font-size: 1.1rem;
-            line-height: 1.85;
-            margin-bottom: 2rem;
-            color: #1c1c1c;
-        }
-
-        @media (max-width: 768px) {
-            .recipe-body {
-                padding: 25px 20px;
-            }
-            .recipe-meta-grid {
-                grid-template-columns: 1fr;
-                gap: 15px;
-            }
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+<body class="fade-out recipes-page-body">
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    document.body.classList.remove("fade-out");
-
-    document.querySelectorAll("a").forEach(link => {
-        const href = link.getAttribute("href");
-        if (!href || href.startsWith("#") || href.startsWith("http")) return;
-
-        link.addEventListener("click", function (e) {
-            e.preventDefault();
-            document.body.classList.add("fade-out");
-            setTimeout(() => {
-                window.location.href = href;
-            }, 350);
-        });
-    });
-});
-</script>
-
-<body class="fade-out">
-
-    <!-- MATCHED HEADER WITH TAN/WEATHERED BACKGROUND CLASSES -->
     <header class="main-header inner-page-header tan-page-header">
         <div class="logo">
             <a href="../index.html">
-                <img src="../Logos/WoodsLogoTopClear.png" alt="Logo" class="logo-img">
+                <img src="../Logos/WoodsLogoTopClear.png" alt="First In A Lifetime Logo" class="logo-img" width="120" height="72">
             </a> 
         </div>
         <ul class="nav-links">
@@ -128,66 +96,112 @@ document.addEventListener("DOMContentLoaded", function () {
             <li><a href="../journal.html">Journal</a></li>
             <li><a href="../recipes.html" class="active">Recipes</a></li>
             <li><a href="../photos.html">Photos</a></li>
-            <li class="mobile-hide"><a href="../about.html">About</a></li>
+            <li><a href="../about.html">About</a></li>
         </ul>
     </header>
 
-    <main class="content-container" style="padding: 140px max(6%, 20px) 80px max(6%, 20px); max-width: 1200px; margin: 0 auto;">
+    <main class="content-container internal-page-padding">
         
-        <article class="recipe-body">
+        <article class="recipe-sheet-container">
             
-            <span class="recipe-origin" style="font-family: 'Inter', sans-serif; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; color: #666;">Hanoi, Vietnam // Comfort</span>
-            
-            <h1 style="font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 400; margin-top: 10px; margin-bottom: 20px; letter-spacing: 0.03em; color: #1a1a1a;">
-                Bún Chả
-            </h1>
-
-            <p class="recipe-story-intro">
-                Tender smokey pork patties, cool rice noodles, and a dipping sauce that hits every single tastebud. Recreate one of my absolute favorite international dishes right at home—no plastic children's stool required (though highly suggested).
-            </p>
-
-            <!-- FEATURED RECIPE IMAGE -->
-            <div style="margin: 30px 0; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.1);">
-                <img src="../Photos/Recipes/BunCha.webp" alt="Bún Chả" style="width: 100%; height: auto; display: block;">
-            </div>
-
-            <!-- QUICK INFO METRICS -->
-            <div class="recipe-meta-grid">
-                <div class="meta-item">
-                    <span>Prep Time</span>
-                    <strong>30 Minutes</strong>
-                </div>
-                <div class="meta-item">
-                    <span>Cook Time</span>
-                    <strong>15 Minutes</strong>
-                </div>
-                <div class="meta-item">
-                    <span>Servings</span>
-                    <strong>4 People</strong>
+            <div class="recipe-sheet-actions">
+                <a href="../recipes.html" class="recipe-action-btn">&larr; Back to Gastronomy Index</a>
+                <div style="display: flex; gap: 10px;">
+                    <a href="../Entries/buncha.html" class="recipe-action-btn">Read the Hanoi Story &#8599;</a>
+                    <a href="#recipe-card" class="recipe-action-btn">Jump to Recipe &darr;</a>
+                    <button type="button" class="recipe-action-btn" onclick="window.print()">Print Recipe Card</button>
                 </div>
             </div>
 
-            <!-- INGREDIENTS SECTION -->
-            <h2 class="recipe-section-title">Ingredients</h2>
-            <ul>
-                <li><strong>For the Pork:</strong> 1 lb ground pork (or finely minced pork shoulder), 3 shallots (finely minced), 3 cloves garlic (minced), 2 tbsp fish sauce, 1 tbsp sugar, and black pepper.</li>
-                <li><strong>For the Broth/Dipping Sauce (Nước Chấm):</strong> 1/2 cup fish sauce, 1/2 cup sugar, 2 cups warm water, 3-4 tbsp rice vinegar, lime juice, sliced garlic, and chili.</li>
-                <li><strong>To Serve:</strong> Rice vermicelli noodles (cooked), fresh herbs (mint, cilantro, perilla, basil), green leaf lettuce, and sliced pickled green papaya or carrots.</li>
-            </ul>
+            <div class="recipe-hero-split">
+                <div>
+                    <span class="recipe-origin">Hanoi, Vietnam // Comfort</span>
+                    <h1 class="section-title" style="margin-bottom: 18px;">Bún Chả Hà Nội</h1>
+                    <p class="paragraph">
+                        Tender smoky pork patties, cool rice noodles, and a sauce that hits every tastebud. No tiny plastic kindergarten stool required—though highly suggested.
+                    </p>
+                    <p class="paragraph" style="margin-bottom: 0;">
+                        <em>Customize the marinade and dipping broth ratios below with your own kitchen notes.</em>
+                    </p>
+                </div>
+                <div class="recipe-hero-photo">
+                    <img src="../Photos/Recipes/BunCha.webp" alt="Vietnamese Bún Chả with smoky grilled pork patties and rice noodles" width="600" height="450">
+                </div>
+            </div>
 
-            <!-- INSTRUCTIONS SECTION -->
-            <h2 class="recipe-section-title">Instructions</h2>
-            <ol>
-                <li><strong>Form the Patties:</strong> Combine the minced pork, shallots, garlic, fish sauce, sugar, and pepper in a bowl. Mix thoroughly and shape into small, flat patties.</li>
-                <li><strong>Prepare the Sauce:</strong> Whisk together the water, sugar, and fish sauce until the sugar dissolves. Stir in the vinegar, lime juice, garlic, and chilies to taste. Warm gently if desired.</li>
-                <li><strong>Cook the Pork:</strong> Grill or pan-sear the pork patties over high heat until deeply charred, caramelized, and fully cooked through with a smoky crust.</li>
-                <li><strong>Assemble and Serve:</strong> Serve the hot smoky pork swimming in a warm bowl of the dipping sauce, alongside a separate platter of cool rice noodles, fresh herbs, and greens. Dip and enjoy.</li>
-            </ol>
+            <div id="recipe-card" class="recipe-meta-bar">
+                <div class="recipe-meta-item">
+                    <span>Prep &amp; Marinate</span>
+                    <strong>1 Hr 15 Mins</strong>
+                </div>
+                <div class="recipe-meta-item">
+                    <span>Grill Time</span>
+                    <strong>15–20 Mins</strong>
+                </div>
+                <div class="recipe-meta-item">
+                    <span>Yield</span>
+                    <strong>4 Servings</strong>
+                </div>
+                <div class="recipe-meta-item">
+                    <span>Heat Source</span>
+                    <strong>Charcoal / Broiler</strong>
+                </div>
+            </div>
 
-            <!-- SIGNATURE / NOTE BLOCK -->
-            <div style="margin-top: 50px; border-top: 1px solid #d1cbbd; padding-top: 25px;">
-                <p style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.2rem; color: #4a4a4a; margin: 0;">
-                    "Food is the shortest bridge between a stranger's doorway and your own memory." — Matthew Usewicz
+            <div class="recipe-two-col">
+                <aside class="recipe-ingredients-box">
+                    <h2>Ingredients</h2>
+                    
+                    <h3>The Pork &amp; Marinade</h3>
+                    <ul class="recipe-ingredients-list">
+                        <li>1.5 lbs ground pork shoulder (20%+ fat)</li>
+                        <li>1 lb pork belly, sliced 1/4-inch thick</li>
+                        <li>3 tbsp Vietnamese fish sauce</li>
+                        <li>2 tbsp dark brown sugar</li>
+                        <li>2 shallots &amp; 3 garlic cloves, minced</li>
+                        <li>1 tsp freshly cracked black pepper</li>
+                    </ul>
+
+                    <h3>Warm Nước Chấm Broth</h3>
+                    <ul class="recipe-ingredients-list">
+                        <li>1.5 cups warm water</li>
+                        <li>3.5 tbsp fish sauce</li>
+                        <li>3.5 tbsp granulated sugar</li>
+                        <li>2 tbsp rice vinegar + 1 tbsp fresh lime juice</li>
+                        <li>1 clove minced garlic &amp; sliced Thai chili</li>
+                        <li>Quick-pickled carrot &amp; green papaya slices</li>
+                    </ul>
+
+                    <h3>Table Spread</h3>
+                    <ul class="recipe-ingredients-list">
+                        <li>1 lb round rice vermicelli (bún), boiled &amp; rinsed cool</li>
+                        <li>Fresh mint, Thai basil, cilantro &amp; perilla</li>
+                    </ul>
+                </aside>
+
+                <div class="recipe-steps-box">
+                    <h2>Method</h2>
+                    <ol class="recipe-steps-list">
+                        <li>
+                            <strong>Season &amp; Marinate the Pork:</strong> Divide the minced shallots, garlic, fish sauce, brown sugar, and black pepper evenly between the ground pork shoulder and the sliced pork belly. Mix the ground pork gently so it stays tender, cover both, and chill for at least 1 hour.
+                        </li>
+                        <li>
+                            <strong>Balance the Nước Chấm:</strong> Stir sugar into warm water until dissolved, then add fish sauce, rice vinegar, and lime juice. Taste and adjust until the sweet, sour, and salty notes hit a sharp high-wire balance. Fold in minced garlic, chili, and quick-pickled carrots/papaya.
+                        </li>
+                        <li>
+                            <strong>Char Over High Heat:</strong> Shape the ground pork into small, flattened burger-style patties. Grill both the patties and pork belly strips over hot lump charcoal (or on a wire rack under a preheated broiler) until the edges blister and caramelize.
+                        </li>
+                        <li>
+                            <strong>Submerge &amp; Serve:</strong> Drop the sizzling pork straight off the grates into individual bowls of warm nước chấm so the smoky drippings infuse the broth. Serve with cool rice noodles and whole stems of fresh herbs to dip by the chopstick-full.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="line-cook-notes">
+                <h3>“My Way” — Line-Cook Notes</h3>
+                <p>
+                    Lean pork is the enemy of Bún Chả—make sure your ground pork has at least 20% fat so the patties stay juicy over high heat. If you don't have a charcoal grill handy, broil the pork on a foil-lined sheet pan set on the top rack so the sugars blister without steaming.
                 </p>
             </div>
 
@@ -195,16 +209,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     </main>
 
-<!-- BACK TO RECIPES BUTTON -->
-<div style="margin-top: 50px; text-align: center;">
-    <a href="../recipes.html" style="display: inline-block; font-family: 'Inter', sans-serif; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; color: #1a1a1a; text-decoration: none; border: 1px solid #d1cbbd; padding: 12px 30px; border-radius: 4px; transition: all 0.3s ease; background-color: #f4f1ea;">
-        &larr; Back to The Kitchen
-    </a>
-</div>
-
-    <!-- FOOTER -->
     <footer class="main-footer weathered-leather-block">
-    	<div class="footer-grid">
+        <div class="footer-grid">
             <div class="footer-column">
                 <h3 class="footer-brand">First In A Lifetime</h3>
                 <p class="footer-text">For those who aren't finished exploring. Because the world is too big, the sunsets too beautiful, and the stories too important to believe any adventure should happen only once.</p>
@@ -217,25 +223,40 @@ document.addEventListener("DOMContentLoaded", function () {
                     <li><a href="../recipes.html">Recipes</a></li>
                     <li><a href="../photos.html">Photos</a></li>
                     <li><a href="../about.html">About</a></li>
+                    <li><a href="../privacy.html">Privacy</a></li>
                 </ul>
             </div>
 
             <div class="footer-column">
                 <h4 class="footer-heading">Connect</h4>
                 <ul class="footer-links">
-                    <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank">Instagram</a></li>
-                    <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank">TikTok</a></li>
-                    <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank">YouTube</a></li>
-                    <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                    <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank" rel="noopener noreferrer">Facebook</a></li>
                     <li style="margin-top: 15px;"><a href="mailto:firstinalifetime@gmail.com">Contact Us</a></li>
                 </ul>
             </div>
         </div>
-        <div class="footer-bottom" style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px;">
-            <p style="font-size: 0.85rem; color: #aaa; margin-bottom: 8px;">All original photography, journals, and text content are property of First In A Lifetime. Unauthorized use or duplication is strictly prohibited.</p>
-            <p style="font-size: 0.80rem; color: #888;">&copy; 2026 First In A Lifetime. All rights reserved.</p>
+        <div class="footer-bottom">
+            <p>All original photography, journals, and text content are property of First In A Lifetime. Unauthorized use or duplication is strictly prohibited.</p>
+            <p>&copy; 2026 First In A Lifetime. All rights reserved.</p>
         </div>
     </footer>
 
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.body.classList.remove("fade-out");
+        document.querySelectorAll("a").forEach(link => {
+            const href = link.getAttribute("href");
+            if (!href || href.startsWith("#") || href.startsWith("http") || href.startsWith("mailto:")) return;
+            link.addEventListener("click", function (e) {
+                e.preventDefault();
+                document.body.classList.add("fade-out");
+                setTimeout(() => { window.location.href = href; }, 350);
+            });
+        });
+    });
+    </script>
 </body>
 </html>

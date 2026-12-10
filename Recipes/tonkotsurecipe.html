@@ -1,126 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DSV737RNQC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DSV737RNQC');
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tonkotsu Ramen Broth Recipe — First In A Lifetime</title>
+    
+    <!-- TECHNICAL SEO & OPEN GRAPH -->
+    <link rel="canonical" href="https://firstinalifetime.com/Recipes/tonkotsurecipe.html">
+    <link rel="icon" type="image/png" href="/Logos/favicon.png">
     <link rel="stylesheet" href="../style.css">
+    <meta name="description" content="Rich, velvety homemade Tonkotsu Ramen Broth built from scratch. Step-by-step culinary blueprint and line-cook notes from First In A Lifetime.">
+    <meta property="og:title" content="Tonkotsu Ramen Broth Recipe — First In A Lifetime">
+    <meta property="og:description" content="Warm, comforting, rich, and total umami. Leave canned soup behind and build authentic Tonkotsu ramen broth from scratch.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://firstinalifetime.com/Recipes/tonkotsurecipe.html">
+    <meta property="og:image" content="https://firstinalifetime.com/Photos/Recipes/Ramen.webp">
+
+    <!-- STRUCTURED DATA (Recipe) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Recipe",
+      "name": "Tonkotsu Ramen Broth",
+      "image": [
+        "https://firstinalifetime.com/Photos/Recipes/Ramen.webp"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Matthew Usewicz"
+      },
+      "datePublished": "2026-07-26",
+      "description": "Warm, comforting, rich, and total umami—authentic creamy pork bone Tonkotsu ramen broth made from scratch.",
+      "prepTime": "PT45M",
+      "cookTime": "PT12H",
+      "totalTime": "PT12H45M",
+      "recipeYield": "6 bowls",
+      "recipeCategory": "Main Course",
+      "recipeCuisine": "Japanese",
+      "recipeIngredient": [
+        "4 lbs pork neck bones and trotters (split)",
+        "1 lb pork fatback",
+        "1 large yellow onion, halved",
+        "1 whole head of garlic, halved crosswise",
+        "3-inch knob of fresh ginger, sliced",
+        "1 bunch scallions (white parts for broth, green for garnish)",
+        "Shoyu or shio tare to taste"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "text": "Blanch the pork bones in boiling water for 15 to 20 minutes to purge impurities, then drain and scrub clean under cold running water."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Return clean bones and fatback to a heavy stockpot, cover with fresh cold water, and maintain a vigorous rolling boil for 10 to 12 hours, topping off with boiling water as needed to emulsify the collagen and fat."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Add charred onion, garlic, ginger, and scallion whites during the final 90 minutes of simmering, then strain through a fine-mesh sieve."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Ladle tare into warmed bowls, whisk in piping-hot tonkotsu broth, add freshly boiled ramen noodles, and top with chashu pork, ajitsuke tamago, and scallions."
+        }
+      ]
+    }
+    </script>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-    <meta name="description" content="Tonkotsu Ramen Broth Recipe | First In A Lifetime">
-
-    <!-- RECIPE PAGE STYLING -->
-    <style>
-        .recipe-body {
-            background-color: #faf8f5;
-            color: #1a1a1a;
-            padding: 50px 60px;
-            border-radius: 6px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
-            margin: 40px auto;
-            max-width: 850px;
-        }
-
-        .recipe-meta-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            background: #f4f1ea;
-            padding: 20px;
-            border-radius: 4px;
-            margin: 30px 0;
-            border: 1px solid #d1cbbd;
-            text-align: center;
-        }
-
-        .meta-item span {
-            display: block;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #666;
-            margin-bottom: 5px;
-        }
-
-        .meta-item strong {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.3rem;
-            color: #1a1a1a;
-        }
-
-        .recipe-section-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2rem;
-            font-weight: 400;
-            margin-top: 40px;
-            margin-bottom: 20px;
-            letter-spacing: 0.03em;
-            border-bottom: 1px solid #d1cbbd;
-            padding-bottom: 8px;
-        }
-
-        .recipe-body ul, .recipe-body ol {
-            font-family: 'Inter', sans-serif;
-            font-weight: 300;
-            font-size: 1.05rem;
-            line-height: 1.8;
-            padding-left: 20px;
-            color: #2b2b2b;
-        }
-
-        .recipe-body li {
-            margin-bottom: 12px;
-        }
-
-        .recipe-story-intro {
-            font-family: 'Inter', sans-serif;
-            font-weight: 300;
-            font-size: 1.1rem;
-            line-height: 1.85;
-            margin-bottom: 2rem;
-            color: #1c1c1c;
-        }
-
-        @media (max-width: 768px) {
-            .recipe-body {
-                padding: 25px 20px;
-            }
-            .recipe-meta-grid {
-                grid-template-columns: 1fr;
-                gap: 15px;
-            }
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+<body class="fade-out recipes-page-body">
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    document.body.classList.remove("fade-out");
-
-    document.querySelectorAll("a").forEach(link => {
-        const href = link.getAttribute("href");
-        if (!href || href.startsWith("#") || href.startsWith("http")) return;
-
-        link.addEventListener("click", function (e) {
-            e.preventDefault();
-            document.body.classList.add("fade-out");
-            setTimeout(() => {
-                window.location.href = href;
-            }, 350);
-        });
-    });
-});
-</script>
-
-<body class="fade-out">
-
-    <!-- MATCHED HEADER WITH TAN/WEATHERED BACKGROUND CLASSES -->
     <header class="main-header inner-page-header tan-page-header">
         <div class="logo">
             <a href="../index.html">
-                <img src="../Logos/WoodsLogoTopClear.png" alt="Logo" class="logo-img">
+                <img src="../Logos/WoodsLogoTopClear.png" alt="First In A Lifetime Logo" class="logo-img" width="120" height="72">
             </a> 
         </div>
         <ul class="nav-links">
@@ -128,67 +93,107 @@ document.addEventListener("DOMContentLoaded", function () {
             <li><a href="../journal.html">Journal</a></li>
             <li><a href="../recipes.html" class="active">Recipes</a></li>
             <li><a href="../photos.html">Photos</a></li>
-            <li class="mobile-hide"><a href="../about.html">About</a></li>
+            <li><a href="../about.html">About</a></li>
         </ul>
     </header>
 
-    <main class="content-container" style="padding: 140px max(6%, 20px) 80px max(6%, 20px); max-width: 1200px; margin: 0 auto;">
+    <main class="content-container internal-page-padding">
         
-        <article class="recipe-body">
+        <article class="recipe-sheet-container">
             
-            <span class="recipe-origin" style="font-family: 'Inter', sans-serif; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; color: #666;">Tokyo, Japan // Staples</span>
-            
-            <h1 style="font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 400; margin-top: 10px; margin-bottom: 20px; letter-spacing: 0.03em; color: #1a1a1a;">
-                Tonkotsu Ramen Broth
-            </h1>
-
-            <p class="recipe-story-intro">
-                Warm, comforting, rich, and total umami. Leave that canned soup in your pantry and step into the world of genuine, slow-cooked ramen mastery.
-            </p>
-
-            <!-- FEATURED RECIPE IMAGE -->
-            <div style="margin: 30px 0; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.1);">
-                <img src="../Photos/Recipes/Ramen.webp" alt="Tonkotsu Ramen Broth" style="width: 100%; height: auto; display: block;">
+            <div class="recipe-sheet-actions">
+                <a href="../recipes.html" class="recipe-action-btn">&larr; Back to Gastronomy Index</a>
+                <div style="display: flex; gap: 10px;">
+                    <a href="#recipe-card" class="recipe-action-btn">Jump to Recipe &darr;</a>
+                    <button type="button" class="recipe-action-btn" onclick="window.print()">Print Recipe Card</button>
+                </div>
             </div>
 
-            <!-- QUICK INFO METRICS -->
-            <div class="recipe-meta-grid">
-                <div class="meta-item">
+            <div class="recipe-hero-split">
+                <div>
+                    <span class="recipe-origin">Tokyo, Japan // Staples</span>
+                    <h1 class="section-title" style="margin-bottom: 18px;">Tonkotsu Ramen Broth</h1>
+                    <p class="paragraph">
+                        Warm, comforting, rich, and total umami. Forget the canned soup snowman—real tonkotsu is a lesson in patience, high-heat emulsification, and what happens when collagen, marrow, and fat surrender into liquid velvet.
+                    </p>
+                    <p class="paragraph" style="margin-bottom: 0;">
+                        <em>Customize the exact measurements and tare ratios below with your own kitchen notes.</em>
+                    </p>
+                </div>
+                <div class="recipe-hero-photo">
+                    <img src="../Photos/Recipes/Ramen.webp" alt="Homemade Tonkotsu Ramen Broth with traditional toppings" width="600" height="450">
+                </div>
+            </div>
+
+            <div id="recipe-card" class="recipe-meta-bar">
+                <div class="recipe-meta-item">
                     <span>Prep Time</span>
-                    <strong>45 Minutes</strong>
+                    <strong>45 Mins</strong>
                 </div>
-                <div class="meta-item">
-                    <span>Cook Time</span>
-                    <strong>12 Hours</strong>
+                <div class="recipe-meta-item">
+                    <span>Simmer / Boil</span>
+                    <strong>10–12 Hours</strong>
                 </div>
-                <div class="meta-item">
-                    <span>Servings</span>
-                    <strong>6-8 People</strong>
+                <div class="recipe-meta-item">
+                    <span>Yield</span>
+                    <strong>6 Bowls</strong>
+                </div>
+                <div class="recipe-meta-item">
+                    <span>Technique</span>
+                    <strong>Rolling Emulsion</strong>
                 </div>
             </div>
 
-            <!-- INGREDIENTS SECTION -->
-            <h2 class="recipe-section-title">Ingredients</h2>
-            <ul>
-                <li><strong>The Bones:</strong> 3-4 lbs pork neck bones and pork femur/leg bones (ask your butcher to cut them in half to release the marrow).</li>
-                <li><strong>Aromatics:</strong> 1 head of garlic (halved horizontally), 1 large knob of fresh ginger (thickly sliced), 2-3 scallions or leeks, and 1 onion.</li>
-                <li><strong>The Liquids & Seasonings:</strong> Water, a splash of sake, soy sauce, and sea salt or shio tare for final seasoning.</li>
-                <li><strong>To Serve:</strong> Fresh ramen noodles, soft-boiled ajitsuke tamago (ramen eggs), chashu pork slices, menma, and chopped green onions.</li>
-            </ul>
+            <div class="recipe-two-col">
+                <aside class="recipe-ingredients-box">
+                    <h2>Ingredients</h2>
+                    
+                    <h3>The Bones &amp; Base</h3>
+                    <ul class="recipe-ingredients-list">
+                        <li>4 lbs pork neck bones &amp; split trotters</li>
+                        <li>1 lb pork fatback (for richness)</li>
+                        <li>Cold filtered water to cover</li>
+                    </ul>
 
-            <!-- INSTRUCTIONS SECTION -->
-            <h2 class="recipe-section-title">Instructions</h2>
-            <ol>
-                <li><strong>Blanch the Bones:</strong> Place all pork bones in a large stockpot, cover with cold water, and bring to a rolling boil for 10 minutes. Dump the water and thoroughly wash each bone individually under running water to remove any scum or impurities.</li>
-                <li><strong>The Rolling Boil:</strong> Clean the pot, return the clean bones, and cover with fresh water. Bring to a vigorous, rolling boil. Tonkotsu requires a continuous rolling boil rather than a gentle simmer so that the fat and collagen emulsify into the water.</li>
-                <li><strong>Add Aromatics:</strong> After the broth has turned milky white (usually around 4 hours), add the garlic, ginger, onion, and scallions into the pot.</li>
-                <li><strong>Simmer and Strain:</strong> Maintain the boil, topping up with boiling water as needed, for at least 10 to 12 hours. Once rich and opaque, strain the broth through a fine-mesh sieve. Season with your tare or salt to taste, ladle over fresh noodles, and serve hot.</li>
-            </ol>
+                    <h3>The Aromatics (Final 90 Mins)</h3>
+                    <ul class="recipe-ingredients-list">
+                        <li>1 large yellow onion, halved</li>
+                        <li>1 whole head garlic, halved crosswise</li>
+                        <li>3-inch piece fresh ginger, sliced</li>
+                        <li>1 bunch scallions (white ends)</li>
+                    </ul>
 
-            <!-- SIGNATURE / NOTE BLOCK -->
-            <div style="margin-top: 50px; border-top: 1px solid #d1cbbd; padding-top: 25px;">
-                <p style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.2rem; color: #4a4a4a; margin: 0;">
-                    "Patience is the primary ingredient. Good broth cannot be rushed, and neither can a life well traveled." — Matthew Usewicz
+                    <h3>Bowl Assembly</h3>
+                    <ul class="recipe-ingredients-list">
+                        <li>2–3 tbsp Shoyu or Shio Tare per bowl</li>
+                        <li>6 portions fresh thin ramen noodles</li>
+                        <li>Chashu pork belly, jammy eggs, nori &amp; sliced scallions</li>
+                    </ul>
+                </aside>
+
+                <div class="recipe-steps-box">
+                    <h2>Method</h2>
+                    <ol class="recipe-steps-list">
+                        <li>
+                            <strong>Purge &amp; Scrub the Bones:</strong> Place pork neck bones and trotters in a large stockpot, cover with cold water, and bring to a hard boil for 15–20 minutes until gray scum rises to the top. Drain completely in a colander and scrub each bone clean under cold running water.
+                        </li>
+                        <li>
+                            <strong>The Rolling Emulsion Boil:</strong> Return the scrubbed bones and pork fatback to a clean heavy pot. Cover with fresh cold water by 3 inches and bring to a vigorous, rolling boil. Keep the lid partially cracked and maintain a steady boil for 10 to 12 hours—the agitation whips the melted fat and gelatin into that signature creamy white opacity. Top off with boiling water every couple of hours so the bones stay submerged.
+                        </li>
+                        <li>
+                            <strong>Infuse the Aromatics:</strong> During the final 90 minutes of cooking, drop in the halved onion, garlic head, sliced ginger, and scallion whites. Do not add them earlier or they will turn bitter over a 12-hour boil.
+                        </li>
+                        <li>
+                            <strong>Strain &amp; Finish:</strong> Smash the softened fatback through a fine-mesh strainer into the broth, discard the solids, and season each warmed serving bowl with your tare base before ladling in piping-hot broth and freshly boiled noodles.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="line-cook-notes">
+                <h3>“My Way” — Line-Cook Notes</h3>
+                <p>
+                    Don't baby this stock with a gentle French simmer—tonkotsu needs a turbulent boil to mechanically emulsify the fat droplets into the broth. If you're scaling a batch for the week, portion the cooled broth into quart deli containers without the tare; it freezes like a dream and reheats to restaurant quality in five minutes.
                 </p>
             </div>
 
@@ -196,16 +201,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     </main>
 
-<!-- BACK TO RECIPES BUTTON -->
-<div style="margin-top: 50px; text-align: center;">
-    <a href="../recipes.html" style="display: inline-block; font-family: 'Inter', sans-serif; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; color: #1a1a1a; text-decoration: none; border: 1px solid #d1cbbd; padding: 12px 30px; border-radius: 4px; transition: all 0.3s ease; background-color: #f4f1ea;">
-        &larr; Back to The Kitchen
-    </a>
-</div>
-
-    <!-- FOOTER -->
     <footer class="main-footer weathered-leather-block">
-    	<div class="footer-grid">
+        <div class="footer-grid">
             <div class="footer-column">
                 <h3 class="footer-brand">First In A Lifetime</h3>
                 <p class="footer-text">For those who aren't finished exploring. Because the world is too big, the sunsets too beautiful, and the stories too important to believe any adventure should happen only once.</p>
@@ -218,25 +215,40 @@ document.addEventListener("DOMContentLoaded", function () {
                     <li><a href="../recipes.html">Recipes</a></li>
                     <li><a href="../photos.html">Photos</a></li>
                     <li><a href="../about.html">About</a></li>
+                    <li><a href="../privacy.html">Privacy</a></li>
                 </ul>
             </div>
 
             <div class="footer-column">
                 <h4 class="footer-heading">Connect</h4>
                 <ul class="footer-links">
-                    <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank">Instagram</a></li>
-                    <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank">TikTok</a></li>
-                    <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank">YouTube</a></li>
-                    <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/firstinalifetimetravel/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.tiktok.com/@firstinalifetime" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                    <li><a href="https://www.youtube.com/@FirstInALifetimeTravel" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/profile.php?id=61550724866863" target="_blank" rel="noopener noreferrer">Facebook</a></li>
                     <li style="margin-top: 15px;"><a href="mailto:firstinalifetime@gmail.com">Contact Us</a></li>
                 </ul>
             </div>
         </div>
-        <div class="footer-bottom" style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px;">
-            <p style="font-size: 0.85rem; color: #aaa; margin-bottom: 8px;">All original photography, journals, and text content are property of First In A Lifetime. Unauthorized use or duplication is strictly prohibited.</p>
-            <p style="font-size: 0.80rem; color: #888;">&copy; 2026 First In A Lifetime. All rights reserved.</p>
+        <div class="footer-bottom">
+            <p>All original photography, journals, and text content are property of First In A Lifetime. Unauthorized use or duplication is strictly prohibited.</p>
+            <p>&copy; 2026 First In A Lifetime. All rights reserved.</p>
         </div>
     </footer>
 
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.body.classList.remove("fade-out");
+        document.querySelectorAll("a").forEach(link => {
+            const href = link.getAttribute("href");
+            if (!href || href.startsWith("#") || href.startsWith("http") || href.startsWith("mailto:")) return;
+            link.addEventListener("click", function (e) {
+                e.preventDefault();
+                document.body.classList.add("fade-out");
+                setTimeout(() => { window.location.href = href; }, 350);
+            });
+        });
+    });
+    </script>
 </body>
 </html>
