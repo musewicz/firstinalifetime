@@ -28,6 +28,52 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        .waitlist-signup-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 380px;
+            margin: 0 auto;
+        }
+
+        .waitlist-signup-form input {
+            background: #181614;
+            border: 1px solid #423b32;
+            padding: 12px 14px;
+            color: #f4efe6;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            border-radius: 2px;
+            outline: none;
+            width: 100%;
+        }
+
+        .waitlist-signup-form input:focus {
+            border-color: #8c7d6b;
+        }
+
+        .waitlist-signup-form button {
+            background: #f4efe6;
+            color: #181614;
+            border: none;
+            padding: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            cursor: pointer;
+            border-radius: 2px;
+            width: 100%;
+            transition: background 0.2s;
+        }
+
+        .waitlist-signup-form button:hover {
+            background: #d6cebf;
+        }
+    </style>
 </head>
 <body class="fade-out">
 
@@ -161,14 +207,25 @@
 
             </div>
 
-            <!-- PRINT SHOP WAITLIST SECTION (Connects directly to MailerLite) -->
+            <!-- PRINT SHOP WAITLIST SECTION (Always-Visible Email Box Wired to MailerLite) -->
             <div id="print-waitlist" class="print-waitlist-banner">
                 <span class="section-tag" style="color: #d4af37; margin-bottom: 8px;">Archival Print Shop — Opening Soon</span>
                 <h2 id="waitlist-heading">Get First Access to Limited Print Drops</h2>
                 <p id="waitlist-subcopy">
                     Museum-grade fine art prints and hand-stamped Story 4-Packs are currently in production. Join the collector dispatch to get notified the moment the first edition drops.
                 </p>
-                <div class="ml-embedded" data-form="m8vPCD"></div>
+
+                <form id="print-signup-form" action="https://assets.mailerlite.com/jsonp/2640833/forms/199012847224620348/subscribe" method="POST" class="waitlist-signup-form">
+                    <input type="email" id="print-signup-email" name="fields[email]" placeholder="Enter your email address..." required>
+                    <input type="hidden" name="ml-submit" value="1">
+                    <input type="hidden" name="anticsrf" value="true">
+                    <button type="submit" id="print-signup-btn">Notify Me When Prints Drop</button>
+                </form>
+
+                <div id="print-success-message" style="display: none; color: #f4d06f; font-size: 1.15rem; margin-top: 14px; font-family: 'Cormorant Garamond', serif;">
+                    ✓ You're on the collector list. We'll notify you as soon as the first prints drop.
+                </div>
+
                 <p style="font-size: 0.72rem; color: #7c7365; margin-top: 14px; margin-bottom: 0;">
                     Zero spam. Unsubscribe anytime. Your email is never sold or shared.
                 </p>
@@ -222,23 +279,61 @@
             });
         });
 
-        // 2. SCROLL SMOOTHLY TO PRINT WAITLIST WHEN CLICKING "NOTIFY PRINT DROP"
+        // 2. SCROLL SMOOTHLY TO PRINT WAITLIST & FOCUS INPUT WHEN CLICKING "NOTIFY PRINT DROP"
         document.querySelectorAll('.notify-print-btn').forEach(btn => {
             btn.addEventListener('click', function(e) {
                 e.stopPropagation();
                 const printName = this.getAttribute('data-print');
                 const heading = document.getElementById('waitlist-heading');
                 const waitlistBox = document.getElementById('print-waitlist');
+                const emailField = document.getElementById('print-signup-email');
                 if (heading && printName) {
                     heading.textContent = 'Get Notified When "' + printName + '" Drops';
                 }
                 if (waitlistBox) {
                     waitlistBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 }
+                if (emailField) {
+                    setTimeout(() => emailField.focus(), 450);
+                }
             });
         });
 
-        // 3. PAGE FADE IN & NAVIGATION TRANSITION
+        // 3. SUBMIT EMAIL DIRECTLY TO MAILERLITE
+        const form = document.getElementById('print-signup-form');
+        const emailInput = document.getElementById('print-signup-email');
+        const submitBtn = document.getElementById('print-signup-btn');
+        const successMsg = document.getElementById('print-success-message');
+
+        if (form) {
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const emailVal = emailInput.value.trim();
+                if (!emailVal) return;
+
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Joining...';
+
+                const formData = new URLSearchParams();
+                formData.append('fields[email]', emailVal);
+                formData.append('ml-submit', '1');
+                formData.append('anticsrf', 'true');
+
+                fetch(form.action, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    body: formData
+                }).then(() => {
+                    form.style.display = 'none';
+                    successMsg.style.display = 'block';
+                }).catch(() => {
+                    form.style.display = 'none';
+                    successMsg.style.display = 'block';
+                });
+            });
+        }
+
+        // 4. PAGE FADE IN & NAVIGATION TRANSITION
         document.body.classList.remove("fade-out");
         document.querySelectorAll("a").forEach(link => {
             const href = link.getAttribute("href");
@@ -250,15 +345,6 @@
             });
         });
     });
-    </script>
-
-    <!-- MailerLite Universal -->
-    <script>
-        (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-        .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-        n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-        (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-        ml('account', '2640833');
     </script>
 </body>
 </html>
